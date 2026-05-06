@@ -12,7 +12,7 @@ Repository ini berisi kumpulan proyek latihan dan hasil yang saya kerjakan pada 
 ### 📂 Key Features & Learning Points
 - Implementasi CRUD (Create, Read, Update, Delete) untuk manajemen data.
 - Validasi data menggunakan Form Request.
-- Penanganan relasi database (One-to-Many / Many-to-Many).
+- Penanganan relasi database (One-to-Many).
 - Implementasi Bearer Token, Scope, RateLimit.
 
 ### 📝 Note
